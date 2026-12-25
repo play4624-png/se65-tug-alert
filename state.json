@@ -323,7 +323,7 @@
         "Work": "DE",
         "B": "S",
         "B/T": "",
-        "배정예선": "구38"
+        "배정예선": "서41,구38"
       },
       "308 HYODONG CHEMI|2026/12/25 21:30|WA-W|GSU-2|#1": {
         "선박명": "308 HYODONG CHEMI",
@@ -1232,8 +1232,6 @@
   "keyboard_ready": true,
   "keyboard_chat_id": "-1003918053220",
   "keyboard_mode": "inline",
-  "recent_alerts": {
-    "7696486a4b02dfbbb694c901009cecaf5ca080eea8cff5c03bef8ae5d46d5877": 1798188922.837585
-  },
+  "recent_alerts": {},
   "telegram_offset": 431794744
 }
