@@ -637,7 +637,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "광13,구18"
       },
       "HUI SHUN NO.1|2026/12/27 06:30|PS-3|CTS|#1": {
         "선박명": "HUI SHUN NO.1",
@@ -1172,8 +1172,6 @@
   "keyboard_ready": true,
   "keyboard_chat_id": "-1003918053220",
   "keyboard_mode": "inline",
-  "recent_alerts": {
-    "5a5d7a9e1d41a268f62456529f1dc2d18abb223a8ec18f8caa312aa90f41acf5": 1798272321.906729
-  },
+  "recent_alerts": {},
   "telegram_offset": 431794744
 }
