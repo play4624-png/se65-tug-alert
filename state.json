@@ -313,7 +313,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": "도88,마60"
+        "배정예선": "서65,광60"
       },
       "HAPPY LUCKY|2026/12/27 00:30|CTN-15|PS-3|#1": {
         "선박명": "HAPPY LUCKY",
@@ -361,7 +361,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": "서65,광60"
+        "배정예선": "도88,마60"
       },
       "SH VENUS|2026/12/27 01:30|WA-W|GSU-1|#1": {
         "선박명": "SH VENUS",
@@ -1112,6 +1112,9 @@
   "keyboard_ready": true,
   "keyboard_chat_id": "-1003918053220",
   "keyboard_mode": "inline",
-  "recent_alerts": {},
+  "recent_alerts": {
+    "9e57e7c72c7e3b80adf3bf43f938776d81eabcbc748cbef20ec2166fbe834501": 1798289127.063201,
+    "7a5c4b39f2b6f8cf894ecebfd90b47a816f7c42c80a8f1f4f2ae7a50b31303cb": 1798289127.667436
+  },
   "telegram_offset": 431794744
 }
