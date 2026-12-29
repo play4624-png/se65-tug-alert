@@ -1016,8 +1016,6 @@
   "keyboard_ready": true,
   "keyboard_chat_id": "-1003918053220",
   "keyboard_mode": "inline",
-  "recent_alerts": {
-    "af951d37fb4245210fc38e2c2ced5aa406f38578cfb6105dd95ee81e60192302": 1798585828.083805
-  },
+  "recent_alerts": {},
   "telegram_offset": 431794744
 }
