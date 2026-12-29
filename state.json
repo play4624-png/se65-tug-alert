@@ -385,6 +385,18 @@
         "B/T": "N",
         "배정예선": "오17"
       },
+      "TAECHANG GOLD|2026/12/30 13:00|WA-A|GSP-4|#1": {
+        "선박명": "TAECHANG GOLD",
+        "총톤수": "2,114",
+        "흘수": "0",
+        "요청일시": "2026/12/30 13:00",
+        "시작점": "WA-A",
+        "종료점": "GSP-4",
+        "Work": "BE",
+        "B": "P",
+        "B/T": "Y",
+        "배정예선": ""
+      },
       "QINGDAO TRADER|2026/12/30 13:30|YSD|YSD|#1": {
         "선박명": "QINGDAO TRADER",
         "총톤수": "9,944",
@@ -1005,8 +1017,6 @@
   "keyboard_chat_id": "-1003918053220",
   "keyboard_mode": "inline",
   "recent_alerts": {
-    "8fe18ad5065b5568d0767ab3afd2eeca6e797d2c78bf849c23a94a6278a294ae": 1798585523.551721,
-    "d108300b9187ddab676c00e9e83430a2c8cc4066abcd81dd7cc8a12babe8cc78": 1798585524.114382,
     "af951d37fb4245210fc38e2c2ced5aa406f38578cfb6105dd95ee81e60192302": 1798585828.083805
   },
   "telegram_offset": 431794744
